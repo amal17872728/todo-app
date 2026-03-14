@@ -5,6 +5,8 @@ const schema = a.schema({
     name: a.string().required(),
     description: a.string(),
     completed: a.boolean().required(),
+    dueDate: a.string(),
+    category: a.string(),
   }).authorization(allow => [allow.publicApiKey()]),
 });
 

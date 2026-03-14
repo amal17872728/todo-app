@@ -312,7 +312,7 @@
        {
         "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
        },
-       "/330aaa44fad7d652e1ba912971522c346aac08ada59407cac59db2f178d58118.json"
+       "/abbd265ea4c727d37fb623833c1fbf4ec81713a088805b18dc339ba5e294f198.json"
       ]
      ]
     }
